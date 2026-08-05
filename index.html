@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bunzzz — Serious Bunz, Serious Flavor</title>
+<meta name="description" content="Bunzzz burger joint — Sadat City, 9th District. Full menu, delivery, and online ordering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700;800&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="promo-strip">
+  <span class="en">🔥 Make it <strong>Double</strong> on any burger for just +60 EGP</span>
+  <span class="ar">🔥 خليها <strong>دابل</strong> على أي برجر بـ 60 جنيه بس</span>
+</div>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="brand"><span>BUNZZZ</span><span class="dot">•</span></div>
+    <div class="nav-links" id="navLinks">
+      <a href="#menu"><span class="en">Menu</span><span class="ar">المنيو</span></a>
+      <a href="#delivery"><span class="en">Delivery</span><span class="ar">الدليفري</span></a>
+      <a href="#location"><span class="en">Location</span><span class="ar">الموقع</span></a>
+      <a href="https://wa.me/201080647021" target="_blank" rel="noopener"><span class="en">Call / WhatsApp</span><span class="ar">اتصل / واتساب</span></a>
+    </div>
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button id="btnEn" class="active" onclick="setLang('en')">EN</button>
+        <button id="btnAr" onclick="setLang('ar')">AR</button>
+      </div>
+      <button class="cart-btn" onclick="openCart()">
+        <span>🛒</span><span id="cartCountNav">0</span>
+      </button>
+      <button class="burger-btn" id="burgerToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="en">Sadat City · 9th District</span><span class="ar">مدينة السادات · المنطقة التاسعة</span></span>
+      <h1 class="hero-title">
+        <span class="en">Serious <span class="accent">Bunz</span>,<br>Serious Flavor.</span>
+        <span class="ar">بانز <span class="accent">جامد</span>..<br>وطعم مايتنساش.</span>
+      </h1>
+      <p class="hero-sub">
+        <span class="en">42 items, one menu: stacked beef burgers, crispy chicken, sides, and sauces. Build your order below and send it straight to us on WhatsApp.</span>
+        <span class="ar">٤٢ صنف في منيو واحد: برجر بيف متكوم، كريسبي تشيكن، سايدز، وصوصات. جهز طلبك تحت وابعته لينا على واتساب على طول.</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#menu"><span class="en">See Full Menu</span><span class="ar">شوف المنيو كامل</span></a>
+        <a class="btn btn-outline" href="tel:+201080647021"><span class="en">Call 010 8064 7021</span><span class="ar">اتصل 010 8064 7021</span></a>
+      </div>
+      <div class="rating-badge">
+        <span class="stars">★★★★★</span>
+        <span><strong>4.6</strong> <span class="en">· 17 Google reviews</span><span class="ar">· ١٧ تقييم على جوجل</span></span>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="assets/burger-loaded.jpg" alt="Bunzzz loaded burger with cheese pour">
+      <div class="badge-float"><span class="en">Fresh Off<br>The Grill</span><span class="ar">طازة على<br>النار</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<!-- ABOUT -->
+<section class="section-pad" id="about">
+  <div class="wrap about-grid">
+    <div class="about-media"><img src="assets/burger-classic.jpg" alt="Bunzzz burger held in front of storefront"></div>
+    <div>
+      <div class="section-head" style="margin-bottom:0;">
+        <span class="kicker"><span class="en">Built Bun-First</span><span class="ar">البداية من الرغيف</span></span>
+        <h2><span class="en">Every layer<br>earns its place.</span><span class="ar">كل طبقة في<br>البرجر ليها سبب.</span></h2>
+      </div>
+      <ul class="about-list">
+        <li><span class="num">01</span><span><span class="en"><strong>Toasted, dusted buns</strong> — soft inside, structured enough to hold the stack together.</span><span class="ar"><strong>عيش سمسم متحمّص</strong> — طري من جوه وقوي بره عشان يشيل التكوين كله.</span></span></li>
+        <li><span class="num">02</span><span><span class="en"><strong>Flame-seared patties</strong>, pressed and grilled fresh to order.</span><span class="ar"><strong>لحمة مشوية على النار</strong> بتتحضر وقت الطلب.</span></span></li>
+        <li><span class="num">03</span><span><span class="en"><strong>House sauces & a cheese pour</strong> most kitchens won't bother making from scratch.</span><span class="ar"><strong>صوص بيتي ونزلة جبنة</strong> مطاعم كتير مش بتتعب نفسها تعملها زي ما إحنا بنعملها.</span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu section-pad" id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker"><span class="en">Full Menu</span><span class="ar">المنيو كامل</span></span>
+      <h2><span class="en">Build your order.</span><span class="ar">جهز طلبك.</span></h2>
+      <p><span class="en">Tap "Add" on anything you want — your order builds in the cart, ready to send on WhatsApp.</span><span class="ar">دوس "أضف" على أي صنف عايزه — الطلب هيتجمع في الكارت، وجاهز تبعته على واتساب.</span></p>
+    </div>
+
+    <div class="tabs" id="tabButtons"></div>
+    <div class="cat-banner" id="catBanner"></div>
+    <div class="menu-grid" id="menuGrid"></div>
+
+    <p class="menu-note">
+      <span class="en">Prices in EGP. Add extra toppings to any sandwich — see the "Extras" tab.</span>
+      <span class="ar">الأسعار بالجنيه المصري. تقدر تضيف إضافات لأي ساندوتش — شوف تاب "إضافات".</span>
+    </p>
+  </div>
+</section>
+
+<!-- DELIVERY -->
+<section class="delivery section-pad" id="delivery">
+  <div class="wrap delivery-grid">
+    <div>
+      <div class="section-head">
+        <span class="kicker"><span class="en">Delivery</span><span class="ar">الدليفري</span></span>
+        <h2><span class="en">Stay home.<br>Bunzzz is on the way.</span><span class="ar">خليك في البيت..<br>وبانزك في الطريق.</span></h2>
+        <p><span class="en">Dine-in at Silo Plaza until 9 PM daily. After that, we keep delivering — however late it gets.</span><span class="ar">الفرع شغال لحد الساعة ٩ بالليل. وبعد كده بنفضل نوصل دليفري لحد أي وقت متأخر.</span></p>
+      </div>
+      <ul class="steps">
+        <li><span class="num">1</span><span class="txt"><strong><span class="en">Build your order above</span><span class="ar">جهز طلبك فوق</span></strong><span><span class="en">Add every item you want to your cart.</span><span class="ar">ضيف كل الأصناف اللي عايزها للكارت.</span></span></span></li>
+        <li><span class="num">2</span><span class="txt"><strong><span class="en">Send it on WhatsApp</span><span class="ar">ابعته على واتساب</span></strong><span><span class="en">One tap sends your full order & total straight to us.</span><span class="ar">ضغطة واحدة وتبعت الطلب كامل بالسعر لينا على طول.</span></span></span></li>
+        <li><span class="num">3</span><span class="txt"><strong><span class="en">We confirm & deliver</span><span class="ar">بنأكد وبنوصل</span></strong><span><span class="en">We confirm total & time, then it's hot and on its way.</span><span class="ar">بنأكدلك السعر والوقت، وبعدها الطلب سخن وطالع لعندك.</span></span></span></li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#menu"><span class="en">Start Your Order</span><span class="ar">ابدأ طلبك</span></a>
+        <a class="btn btn-outline" href="tel:+201080647021"><span class="en">Or Call Us</span><span class="ar">أو اتصل بينا</span></a>
+      </div>
+    </div>
+    <div class="delivery-media"><img src="assets/delivery-ad.jpg" alt="Bunzzz delivery bag with burger"></div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust section-pad">
+  <div class="wrap trust-inner">
+    <div class="section-head" style="margin:0 auto 24px; text-align:center;">
+      <span class="kicker"><span class="en">Rated by the neighborhood</span><span class="ar">تقييم من أهل المنطقة</span></span>
+    </div>
+    <div class="big-rating">4.6</div>
+    <div class="stars-lg">★★★★★</div>
+    <p><span class="en">Based on 17 reviews on Google — come see why locals keep coming back.</span><span class="ar">بناءً على ١٧ تقييم على جوجل — تعالى شوف بنفسك ليه العملاء بيرجعوا تاني.</span></p>
+    <a class="btn-outline-blue" href="https://www.google.com/search?q=food&sca_esv=1cb68c34dee2a72d" target="_blank" rel="noopener">
+      <span class="en">View Reviews on Google</span><span class="ar">شوف التقييمات على جوجل</span>
+    </a>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location section-pad" id="location">
+  <div class="wrap loc-grid">
+    <div class="loc-card">
+      <h3><span class="en">Visit or Order</span><span class="ar">تعالى أو اطلب</span></h3>
+      <div class="info-row"><span class="ic">📍</span><span><span class="en">Abu Bakr El-Seddik St, 9th District — Silo Plaza Mall, 2nd Floor, Sadat City, Menofia</span><span class="ar">شارع أبو بكر الصديق، المنطقة التاسعة — مول سايلو بلازا، الدور الثاني، مدينة السادات، المنوفية</span></span></div>
+      <div class="info-row"><span class="ic">📞</span><span><a href="tel:+201080647021">010 8064 7021</a></span></div>
+      <div class="info-row"><span class="ic">🕐</span><span><span class="en">Dine-in daily until 9 PM · Delivery until late</span><span class="ar">الفرع يوميًا لحد ٩ بالليل · دليفري لحد وقت متأخر</span></span></div>
+      <div class="cta-row" style="margin-top:22px;">
+        <a class="btn btn-solid-blue" href="https://wa.me/201080647021" target="_blank" rel="noopener"><span class="en">WhatsApp Us</span><span class="ar">واتساب</span></a>
+        <a class="btn btn-outline" style="border-color:var(--blue); color:var(--blue);" href="https://maps.google.com/maps?ftid=0x1458bf90995e8e93:0x1af5dfc293280e7f" target="_blank" rel="noopener"><span class="en">Get Directions</span><span class="ar">اتجاهات الطريق</span></a>
+      </div>
+    </div>
+    <div class="map-frame">
+      <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=9GFC%2B4RV%20Sadat%20City%20Menofia&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">BUNZZZ</div>
+    <div class="foot-links">
+      <a href="#menu"><span class="en">Menu</span><span class="ar">المنيو</span></a>
+      <a href="#delivery"><span class="en">Delivery</span><span class="ar">الدليفري</span></a>
+      <a href="#location"><span class="en">Location</span><span class="ar">الموقع</span></a>
+      <a href="https://www.facebook.com/profile.php?id=61552833565951" target="_blank" rel="noopener">Facebook</a>
+      <a href="tel:+201080647021">010 8064 7021</a>
+    </div>
+    <div class="copyright">
+      <span class="en">© 2026 Bunzzz — Sadat City. Serious Bunz, Serious Flavor.</span>
+      <span class="ar">© ٢٠٢٦ بانز — مدينة السادات. بانز جامد، طعم مايتنساش.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="call" href="tel:+201080647021"><span class="en">📞 Call</span><span class="ar">📞 اتصل</span></a>
+  <button class="cart-mobile" onclick="openCart()">🛒 <span class="en">Cart</span><span class="ar">الكارت</span> (<span id="cartCountMobile">0</span>)</button>
+</div>
+
+<!-- CART DRAWER -->
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<div class="drawer" id="drawer">
+  <div class="drawer-head">
+    <h3><span class="en">Your Order</span><span class="ar">طلبك</span></h3>
+    <button class="drawer-close" onclick="closeCart()">✕</button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot">
+    <div class="total-row"><span class="en">Total</span><span class="ar">الإجمالي</span><span id="cartTotal">0 EGP</span></div>
+    <button class="checkout-btn" id="checkoutBtn" onclick="checkout()" disabled>
+      <span class="en">Send Order on WhatsApp</span><span class="ar">ابعت الطلب على واتساب</span>
+    </button>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <button class="lightbox-close" onclick="closeLightbox(event)">✕</button>
+  <img id="lightboxImg" src="" alt="Full menu board">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
